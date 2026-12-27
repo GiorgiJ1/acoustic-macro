@@ -1,0 +1,10 @@
+actions:
+  snap:
+    type: kwin
+    name: "Switch to Next Desktop"
+  clap:
+    type: kwin
+    name: "Switch to Next Screen"
+  double_clap:
+    type: launch
+    command: ["konsole"]
